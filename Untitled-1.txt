@@ -1,0 +1,6 @@
+cd "/c/Users/ultim/mes_projets/Stella"
+git add -A
+git commit -m "Actualisation"
+git push --force-with-lease origin HEAD:main
+
+
